@@ -1,4 +1,4 @@
-print("wel come to my 1st project")
+print("welcome to my 1st project")
 print("_"*50)
 students=[]
 count=0
@@ -9,9 +9,11 @@ while True:
     print("_"*50)
     name=input("enter name of student ")
     num_subjects=int(input("enter number subjects "))
+    scores=[]
     for i in range(num_subjects):
-        sub=float(input("enter score of {i+1} subject "))
-        average=sum(sub)/len(sub)
+        sub=float(input(f"enter score of {i+1} subject "))
+        scores.append(sub)
+    average=sum(scores)/len(scores)
     if average>=90:
         print("grade =A")
         print("excellent! ")
